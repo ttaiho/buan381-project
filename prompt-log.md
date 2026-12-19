@@ -145,3 +145,9 @@ Conventions for the scripts: costs (1/n)Σ(y − b0 − x·b)² + λΣb² (ridge
 > https://github.com/ttaiho/buan381-project how does this look
 
 *Result:* Checked the repository's files. GitHub Pages is on and deployed, and data/ is complete, but three fixes were needed: the page was uploaded as "BUAN 381 Project.html" instead of index.html (Pages serves only index.html), README.md was GitHub's empty starter, and replication.R and replication.py were also at the top level. README updated with the live page and repository links.
+
+**Prompt 2.15**
+
+> it works, give me the final checklist
+
+*Result:* Re-checked the published repository: index.html, README.md and prompt-log.md are the final versions; the live page loads. Both replication scripts, run from a fresh copy of the repository, reproduce all 218 values with 0 flagged, and R and Python agree. Remaining fix: delete the duplicate replication.R and replication.py at the top level. Final submission zip built to match the repository.
