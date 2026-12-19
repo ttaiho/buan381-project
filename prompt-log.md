@@ -133,3 +133,15 @@ Conventions for the scripts: costs (1/n)Σ(y − b0 − x·b)² + λΣb² (ridge
 > help me revise those texts. Revise my name: Timothy Tai-Ho. How do i publish on github, walk me through
 
 *Result:* Minimal edits to my text, keeping my wording: Part 2 ("3 interior knots", straight line "beyond" the edges); Part 3 (controls to move, why RMSE, stress test at seeds 1, 2, 3, 4 and 99); Part 4 (penalties "reduce" overfitting by trading bias for variance); Part 5 (controls to move); Part 8 (the nine-coefficient reasoning limited to the LPM and logit; kNN 75.6% in-sample vs 72.8% cross-validated); Part 9 (logit tied for the best cross-validated accuracy in Part 7, highest holdout AUC; tuned kNN 0.2 points ahead in cross-validation only). Name added to the header and README. Licenses checked before publishing: hotel data article open access under CC BY 4.0 with hotel and customer identifiers removed; UCI datasets under CC BY 4.0.
+
+**Prompt 2.13** [attached: screen recording of the page in Safari]
+
+> the html bugs out when i try to scroll
+
+*Result:* Cause: when a new Part came into view, the navigation bar called scrollIntoView on that Part's link; in Safari this scrolls the whole page as well as the bar, so the page snapped back to the top of each Part. Fixed by scrolling only the navigation bar sideways. Tested by scrolling the whole page in wheel steps at laptop and phone sizes: the page advanced on every step and all 11 navigation links lit up in turn.
+
+**Prompt 2.14** [attached: screenshot of the GitHub repository]
+
+> https://github.com/ttaiho/buan381-project how does this look
+
+*Result:* Checked the repository's files. GitHub Pages is on and deployed, and data/ is complete, but three fixes were needed: the page was uploaded as "BUAN 381 Project.html" instead of index.html (Pages serves only index.html), README.md was GitHub's empty starter, and replication.R and replication.py were also at the top level. README updated with the live page and repository links.
